@@ -8,6 +8,12 @@ Interactive AI portfolio for Sujal Gupta.
 - Backend: FastAPI, Python, Groq
 - Knowledge base: `backend/knowledge_base.md`
 
+## Preview
+
+![Landing screenshot](frontend/public/assets/screenshots/landing.png)
+
+![Chat screenshot](frontend/public/assets/screenshots/chat.png)
+
 ## Local Run
 
 Backend:
