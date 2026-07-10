@@ -19,23 +19,32 @@ export const projectsData: Project[] = [
     id: "1",
     category: "Chat Applications",
     title: "VoxVista",
-    thumbnail: "/assets/projects/solveiq-thumb.jpg",
+    thumbnail: "/assets/projects/voxvista_logo.png",
     description: "A real-time multilingual AI chat application with messaging, translation, summarization, and toxicity detection.",
     technologies: ["React", "Node.js", "Socket.io", "MongoDB", "AI APIs"],
     links: [
+      { label: "Live Site", url: "https://vox-vista.vercel.app/" },
       { label: "Portfolio", url: portfolioUrl },
       { label: "GitHub Profile", url: githubProfile }
     ],
-    screenshots: ["/assets/projects/solveiq-ss1.jpg", "/assets/projects/solveiq-ss2.jpg", "/assets/projects/solveiq-ss3.jpg"]
+    screenshots: [
+      "/assets/projects/login.png",
+      "/assets/projects/signup.png",
+      "/assets/projects/chatlisting.png",
+      "/assets/projects/chatSectionWLangSelOpt.png",
+      "/assets/projects/sideProfileSection.png",
+      "/assets/projects/translatedMsgs.png"
+    ]
   },
   {
     id: "2",
     category: "E-learning",
     title: "Baudhika",
-    thumbnail: "/assets/projects/agentflow-thumb.jpg",
+    thumbnail: "/assets/projects/baudhika_logo.png",
     description: "A modern e-learning platform with authentication, course management, student dashboards, and progress tracking.",
     technologies: ["Next.js", "MERN Stack", "TailwindCSS"],
     links: [
+      { label: "Live Site", url: "https://baudhika.com/" },
       { label: "Portfolio", url: portfolioUrl },
       { label: "GitHub Profile", url: githubProfile }
     ],
@@ -45,23 +54,11 @@ export const projectsData: Project[] = [
     id: "3",
     category: "AI Chatbots",
     title: "DeadGPT",
-    thumbnail: "/assets/projects/solveiq-thumb.jpg",
+    thumbnail: "/assets/projects/deadgpt_logo.jpg",
     description: "An AI-powered chatbot with context-aware conversations, memory caching, web search, and fast AI responses.",
     technologies: ["Node.js", "Express", "Gemini API"],
     links: [
-      { label: "Portfolio", url: portfolioUrl },
-      { label: "GitHub Profile", url: githubProfile }
-    ],
-    screenshots: []
-  },
-  {
-    id: "4",
-    category: "Healthcare",
-    title: "HealthSync",
-    thumbnail: "/assets/projects/agentflow-thumb.jpg",
-    description: "A hackathon healthcare platform built to simplify hospital appointment booking across India.",
-    technologies: ["Healthcare Platform", "Appointment Booking", "National Hackathon Project"],
-    links: [
+      { label: "Live Site", url: "https://deadgpt.onrender.com/" },
       { label: "Portfolio", url: portfolioUrl },
       { label: "GitHub Profile", url: githubProfile }
     ],

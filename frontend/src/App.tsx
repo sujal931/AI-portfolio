@@ -134,10 +134,10 @@ function getLocalPortfolioReply(query: string): { intent: ChatMessage['type']; a
     };
   }
 
-  if (q.includes('project') || q.includes('portfolio') || q.includes('voxvista') || q.includes('baudhika') || q.includes('deadgpt') || q.includes('healthsync')) {
+  if (q.includes('project') || q.includes('portfolio') || q.includes('voxvista') || q.includes('baudhika') || q.includes('deadgpt')) {
     return {
       intent: 'projects',
-      ai_text: "I have loaded Sujal's project portfolio above, including VoxVista, Baudhika, DeadGPT, and HealthSync."
+      ai_text: "I have loaded Sujal's project portfolio above, including VoxVista, Baudhika, and DeadGPT."
     };
   }
 

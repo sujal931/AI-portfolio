@@ -228,6 +228,10 @@ Tech Stack:
 - MongoDB
 - AI APIs
 
+Website:
+
+https://vox-vista.vercel.app/
+
 ---
 
 ## Baudhika
@@ -278,22 +282,6 @@ https://deadgpt.onrender.com
 
 ---
 
-## HealthSync
-
-Hackathon healthcare platform.
-
-Purpose:
-
-Create a centralized hospital appointment booking platform for India.
-
-Highlights:
-
-- National-level hackathon project
-- Unified appointment system
-- Healthcare accessibility
-
----
-
 # 5. Education
 
 ## Bachelor of Technology
@@ -327,9 +315,7 @@ Participated in the 24-hour national-level hackathon organized by BML Munjal Uni
 
 Built:
 
-HealthSync
-
-A healthcare platform to simplify appointment booking across hospitals.
+An AI-powered hackathon project focused on practical product development.
 
 ---
 

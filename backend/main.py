@@ -93,7 +93,7 @@ def get_local_response(query: str) -> ChatResponse:
         return ChatResponse(intent="general", ai_text="Sujal is pursuing a B.Tech in Computer Science & Engineering at Panipat Institute of Engineering and Technology (PIET), Haryana, India, with graduation expected in May 2026.")
 
     if any(word in q for word in ["project", "portfolio", "emotion", "email agent", "bot", "invoice", "reservation", "pos"]):
-        return ChatResponse(intent="projects", ai_text="I have displayed Sujal's projects above, including VoxVista, Baudhika, DeadGPT, and HealthSync.")
+        return ChatResponse(intent="projects", ai_text="I have displayed Sujal's projects above, including VoxVista, Baudhika, and DeadGPT.")
 
     if any(word in q for word in ["skill", "stack", "technology", "python", "machine learning", "automation"]):
         return ChatResponse(intent="skills", ai_text="Sujal's core strengths include Next.js, React, Node.js, Python, Golang, MongoDB, PostgreSQL, LangChain, LangGraph, Gemini API, OpenAI API, Docker, and modern deployment workflows.")
